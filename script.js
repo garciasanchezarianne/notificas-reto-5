@@ -5,7 +5,7 @@ const contenedorNoticias = document.getElementById("noticias");
 const btnRefrescar = document.getElementById("btnRefrescar");
 
 function cargarNoticias() {
-    contenedorNoticias.innerHTML = "<p>Cargando noticias...</p>";
+    contenedorNoticias.innerHTML = "<p>Actualizando noticias...</p>";
 
     fetch(url)
         .then(response => {
@@ -49,3 +49,4 @@ btnRefrescar.addEventListener("click", cargarNoticias);
 
 // Cargar noticias al iniciar
 cargarNoticias();
+
